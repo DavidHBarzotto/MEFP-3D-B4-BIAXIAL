@@ -1,0 +1,13 @@
+# Artefatos de compilação Fortran (regeneráveis via compilar.bash)
+*.o
+*.mod
+
+# Executável
+mefp_v9
+
+# Arquivos temporários de execução
+fort.*
+*:Zone.Identifier
+
+# Configuração local do Claude Code
+.claude/
